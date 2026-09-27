@@ -5,7 +5,7 @@
 | Verdict | What to do |
 |---|---|
 | **Keep** | the piece is needed: wear it and upgrade it — what exactly is in the "Upgrading" block ([more](Upgrading)). "Worth reforging" — a good roll, put Reforge here first; "Top roll" — a rare roll on useful stats |
-| **Stopgap** | wear it until you find better: a weapon or accessory without the needed passive, or Epic armor with only one key stat (the verdict names the missing one) |
+| **Stopgap** | wear it until you find better. A weapon or accessory without the needed passive: wear it until a recommended Legendary drops — the verdict names which. That's why an Epic weapon or accessory never goes above "Stopgap", even with a perfect roll, and a good roll is worth Reforge. Epic armor — only one key stat (the verdict names the missing one) |
 | **Fodder** | keep it for Breakthrough: Legendary armor with weak substats, or an item with the needed passive but the wrong main stat |
 | **Maybe** | your call: the details say what's in doubt (for example, the piece is good for a character outside your roster) |
 | **Dismantle** | doesn't suit your characters, or the roll is weak |
@@ -18,8 +18,10 @@ The order of substats a character needs, left is more important: `ATK% › CHC �
 - **yellow** — counts for ½;
 - **grey** — on the piece, but too far down the chain;
 - **dashed** — not on the piece;
-- **marked main** — the piece's main stat: it is never a substat too, so it isn't part of the substat score, but
-  the piece has it. The main stat grows with Enhance, not Reforge, and gives more than the same stat as a substat;
+- **marked main** — the stat is in the piece's main (on armor and weapons also in the fixed lines: a helmet's HP%,
+  a weapon's flat ATK). The main isn't part of the substat score. When the stat can still roll as a substat of the
+  other kind — flat ATK with an ATK% main, EFF% with a flat EFF — it sits next to it after a slash. The main grows with
+  Enhance, not Reforge, and gives more than the same stat as a substat;
 - **struck through at the end** — on the piece, the character doesn't need it.
 
 The first four places count. Two stats with a slash — for example `ATK/ATK%` — share one place in the chain and both

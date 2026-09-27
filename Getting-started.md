@@ -17,6 +17,25 @@ works in the browser, installs on a phone as an app, works offline too. Language
 You get an icon: the app opens without the address bar and fits a split screen next to the game.
 When new data comes out, an "Update" banner appears when you open it.
 
+## Tutorial
+
+On the first launch, the "How to use" card has a **Take it · 1 min** button: a five-step walk through one piece of gear —
+slot and grade, set or main, substats, the verdict and "Next". Take it on the example piece or on your own one from the
+game. On the example, the frame points at the exact buttons and the rest of the screen is dimmed but still works:
+a step counts only when you pick what the example asks for, and a wrong pick gets a hint on how to fix it. Each step
+waits until you do it, "Continue" skips it, ✕ closes the tutorial. Whatever was on the form goes aside and
+comes back at the end. To take it again: ☰ → "Tutorial", or "Tutorial" under the form on a computer, or the top of
+Help. In a low window (a split-screen strip) the tutorial isn't offered by itself — only through the menu. The idea came
+from Sevih, who runs outerpedia.
+
+## Tips and what's new
+
+Some things are easy to miss: the first tap in the grid for an accessory, the 4th substat after Reforge, replacing a
+stat in its row. The app shows a short tip once, when you first get there: one at a time, at most three per launch, and
+only after a pause in tapping. "Got it", or a tap on what the tip points at, and it won't come back. After an update, a
+"New: …" strip lists what changed; "Later" keeps a dot on ☰ and Help until you look. Tips are listed in Help, where they
+can be turned off or shown again. Like the tutorial, they only appear by themselves in a taller window.
+
 ## First steps
 
 1. **Mark your characters:** ☰ → "Characters", the star on each one you own. While the roster is empty, the evaluation

@@ -31,7 +31,7 @@ from Sevih, who runs outerpedia.
 
 ## Tips and what's new
 
-Some things are easy to miss: the first tap in the grid for an accessory, the 4th substat after Reforge, replacing a
+Some things are easy to miss: the first tap in the grid for an accessory, the 4th substat on an Epic, replacing a
 stat in its row. The app shows a short tip once, when you first get there: one at a time, at most three per launch, and
 only after a pause in tapping. "Got it", or a tap on what the tip points at, and it won't come back. After an update, a
 "New: …" strip lists what changed; "Later" keeps a dot on ☰ and Help until you look. Tips are listed in Help, where they
@@ -40,16 +40,18 @@ can be turned off or shown again. Like the tutorial, they only appear by themsel
 ## First steps
 
 1. **Mark your characters:** ☰ → "Characters", the star on each one you own. While the roster is empty, the evaluation
-   uses every character in the game. The roster moves to another device with a code ("export / import").
+   uses every character in the game. The roster moves to another device with a code ("export / import"). Marked a hero? Open them and use the "Worn" tab to record what they wear in the game now.
 2. **Split the screen:** the game in one half, Gear Check in the other.
 3. **Enter the piece:**
    - the slot (row of icons) and grade: `L` — Legendary (Etheric), `E` — Epic (Steel);
    - **armor** — the set, it's in the name after "of" (`Etheric Gloves of Speed` → Speed Set);
      **Legendary weapon and accessory** — find the item and mark the main stat; **Epic weapon and accessory** — just the main stat;
+     a piece already at Breakthrough T4 — tap **"T4"** next to the set or item (a fresh drop is T0, leave it off);
    - **main stat** on a weapon — the ATK% / DEF% / HP% buttons next to the grade; on an accessory — the first tap in the
      grid: until the main is chosen, the grid picks it (in the game it's on top of the piece), then the substats. Faded —
      no one needs that main;
-   - **substats** — tap them in the grid in order, as in the game; yellow segments — buttons 1–4 in the stat's row.
+   - **substats** — tap them in the grid in order, as in the game; segments — buttons 1–6 in the stat's row: all that
+     are lit in the game (a fresh drop has up to 4).
      Stats sit in pairs by parameter, one above the other: ATK% over ATK, HP% over HP, DEF% over DEF, CHC over CHD,
      DMG UP% over DMG RED%, EFF% over RES%; SPD and attack on the left, defense on the right. The grid has all 13
      substats in the game: EFF% and RES% carry a % on the piece too, while flat EFF, flat RES, PEN% and CDMG RED% only
@@ -62,17 +64,17 @@ can be turned off or shown again. Like the tutorial, they only appear by themsel
 <table>
 <tr>
 <td width="50%"><img src="https://raw.githubusercontent.com/cotton-more/outerplane-gear-check/main/screenshots/en/1-grid.png" alt="Attack Set picked: the stats it needs are highlighted"></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/cotton-more/outerplane-gear-check/main/screenshots/en/2-verdict.png" alt="Keep verdict with the priority chain"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/cotton-more/outerplane-gear-check/main/screenshots/en/2-verdict.png" alt="Keep verdict: who it suits and who it starts"></td>
 </tr>
 <tr>
 <td>Pick the set — the stats it needs light up.</td>
-<td>Mark the substats — the verdict replaces the grid: what the best candidate needs and what of it the piece has.</td>
+<td>Mark the substats — the verdict shows who the piece suits and offers to equip it.</td>
 </tr>
 </table>
 
 ## Made a mistake
 
-- **Wrong stat** — tap its name in the row and pick another: the yellow segments stay. You can also pick a stat that
+- **Wrong stat** — tap its name in the row and pick another: the segments stay. You can also pick a stat that
   already sits in another row (the window shows its row number): it moves here and that row is freed. Handy for
   entering the next piece over the last one.
 - **Extra stat** — tap its name → "Remove", or tap that stat in the grid again.
@@ -80,10 +82,8 @@ can be turned off or shown again. Like the tutorial, they only appear by themsel
 
 ## 4th substat on Epic
 
-Epics drop with three substats; the first Reforge adds a fourth. Did a Reforge — mark the new stat with
-"+ 4th substat from Reforge" under the rows — on armor, weapons and accessories. The fourth can pull the piece up:
-two good ones, a so-so third and a fresh SPD is already a "Keep". Which fourths would save the piece, the dice next to
-the stamp and the "One Reforge for luck" block in the details tell you in advance — see
-[Upgrading](Upgrading#the-dice-one-reforge-for-luck).
+Usually an Epic drops with three substats and the first Reforge adds a fourth; some drop with four. If the piece has
+one — mark it with "+ 4th substat" under the rows — on armor, weapons and accessories. The verdict takes the piece as it
+is: it doesn't guess what a Reforge will roll — see [Upgrading](Upgrading#reforge).
 
 Next: [Fast cleanup](Fast-cleanup) · [Reading the verdict](Reading-the-verdict)

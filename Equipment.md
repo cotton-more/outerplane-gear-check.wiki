@@ -2,149 +2,251 @@
 
 # Equipment
 
-The app can remember what each character wears in every build — and then tell you, for a new piece, whether it's
-better than what's already on. Nothing is sent anywhere: it all stays in your browser.
+The app remembers your characters' pieces — and for a new piece it tells you whether any of them needs it. Nothing is
+sent anywhere: everything stays in your browser.
 
-## Putting a piece into a build
+## Pieces belong to the character, builds assemble themselves
 
-Only from a verdict: enter the piece as usual, open the details and tap **"Equip on…"**. The list shows the builds the
-piece fits — first the ones you're gearing, then the other builds of your roster (all characters if the roster is
-empty). Each row says what a tap does — "Replace the helmet — the new one is better", "Equip — no helmet
-yet"; typing a name searches all characters, not only the roster. "Show off-build too" lets you put in a stopgap: what the character really wears now. The piece goes into the
-build as entered — with its yellow segments; a message says what happens to the old piece (for example, "Breakthrough
-material for the new one"), and "Undo" puts the old piece back in that slot — anything else you changed in
-those seconds stays.
+Each character has their own **gear**: the pieces you keep for them in the inventory — worn by them, by someone else or
+by no one. Outerpedia builds **assemble themselves from it**: each slot gets the best piece for that build. One Speed
+helmet counts in both Speed and Speed/Immu — it is one piece, not a copy. Different characters' gear is independent: the
+same piece with Caren and with Rin is two records, and editing Caren's leaves Rin's alone.
 
-On a phone, once a build has something in it, there's a button right under the verdict card too: **"Equip on Caren ·
-Speed"** when the slot is empty, or **"Replace Caren's helmet"** when the new piece is better. The card's third line is
-the comparison: "▲ +25% Caren · Speed +CHD (3rd) · −SPD (4th)" (unless a Reforge dice is there — it comes first).
+**Set combos.** When a build has several set combos (Anarky "Defense mix": Defense ×2 + Penetration ×2, Swiftness ×2
+or Immunity ×2), each combo is filled as its own variant: "Defense mix · Penetration". The card shows the most complete
+variant, the others are in the chips under the tab, and **"N more ▾"** lists them all with progress and "Filling".
 
-The same piece put into another build of the same character is the same piece there, not a copy: Reforge and
-Breakthrough edits apply in both builds. If the same piece (slot, grade, set or item, main and yellow segments) is
-already on another character, the app asks **"Same piece as Rin's helmet?"**: "Move" takes that very piece, with its
-Reforge and Breakthrough, and frees Rin's slot; "Another one" is a different piece: it goes into the build separately,
-Rin keeps hers.
+**A set from any slots.** The app picks which pieces to use and gives advice. A set is broken only when the overall
+result is still a gain: say, much better gloves of another set against the last piece of Defense ×4. A set with an effect
+bonus (Immunity, Penetration, Swiftness…) is never traded for stats.
 
-To put in gear that's already on a character, enter it the same way, from the game's character screen. Try-on makes it
-easiest.
+**Set bonuses follow the pieces' Breakthrough.** ×2 at T4 when at least two pieces of the set are T4, otherwise ×2
+T0–T3; ×4 at T4 when all four are T4, otherwise ×4 T0–T3. Speed, Penetration and Bursting have no ×2 below T4, and their
+×4 T0–T3 is the whole bonus. Examples: Speed T4 T4 → +13%; Speed T4 T4 T0 → +13%; Speed T4 T4 T0 T0 → +25%; Speed T4 ×4
+→ 13 + 12 = 25%; Attack T4 T4 T0 T0 → 35 + 20 = 55%. A stat set's bonus converts into that stat's segments and is weighed
+against the pieces; an incidental set (Effectiveness ×2 on a Speed build) counts too. A piece's Breakthrough is the
+**"T4"** button next to the set (on a Legendary weapon or accessory — next to the item, on an Epic one — next to the
+main stat) on the form and on the piece card: on — T4, off — T0–T3. Weapons and accessories have no set — there "T4" is
+only about material: no more copies are needed for its Breakthrough. **"T?"** shows on old records with no
+Breakthrough set: such a piece counts as below T4 (T0–T3), and the set-bonus advice says "mark Breakthrough" — in the
+game it may already be T4.
 
-## Try-on
+## "Filling"
 
-A check for one character and build. It starts from the character card:
-- **"Gear up this build"** — on a build with nothing in it yet;
-- **"Try on"** — on an empty slot: the form gets the slot and the set the build is missing (the grade stays);
-- **"Try a replacement"** — on the piece card: the slot and set of the piece that's on (for an off-build piece — the set the build is missing);
-- **"Try on pieces"** — under "The weakest".
+Pieces are asked for only by the builds you're **filling**:
+- marked **"Filling"**;
+- started ones — with at least one piece of the build's sets or a listed weapon or accessory (with a listed main), at
+  any Breakthrough (one Speed helmet starts both Speed and Speed/Immu);
+- **"By stats"**, while no build is started.
 
-Above the form there's a **"Try-on · Caren · Speed ✕"** strip. While it's there:
-- the comparison is with this build only, and **"Equip"** and **"Replace"** put the piece straight into it, with no
-  "Equip on whom?";
-- **"Next"** keeps the try-on — enter pieces one after another; **✕** checks for everyone again;
-- the stamp stays common — others may want the piece — and the title after " — " speaks about them and about this
-  character: "Titia and Kappa need it; Caren already wears better", "Dismantle — but Caren's slot is empty: wear it
-  until you find better";
-- a piece off this build (another set, a main it doesn't need) — "off-build" and **"Equip anyway"**.
+Whether a build is started depends on what can be assembled from the character's gear, not on the layout shown. If the
+layout gave a Speed piece's slot to a piece of another set for its stats, Speed is still filled: "— Speed ×2 can be made
+from Caren's pieces, but the layout is better without it".
 
-The character is added to the roster, just as after "Equip". A half-entered piece that was on the form comes back with
-"Undo". Close the app — the try-on stays until ✕.
+Not filling a build? Turn off "Filling": its pieces stop holding the verdict but don't leave — the character keeps the pieces of every build's best layout and of what's worn. Turn it back on and it's filled by the rules again. "Equip" never
+sets "Filling" — only you flip it.
+
+**"By stats".** Every character with builds has a "By stats" build — the last tab: all the character's pieces by the
+substat chain, no sets, and incidental set bonuses count. While no build is started (Eternal in Effectiveness, Stella in
+Attack and Critical Hit), "By stats" fills itself and holds the stamp. The first piece of a build's set or a listed
+weapon or accessory (with a listed main) starts that build, and the "By stats" line turns quiet: it neither holds nor lowers the stamp. "By stats" doesn't hold pieces: a piece only it needs becomes "no longer needed" — unless it's worn. An off-build piece reaches a character only on purpose — a name search in "Equip on whom?" or rating for a character ("Rate a piece for Caren"): it is recorded as worn and held while worn.
+
+## How a piece reaches a character
+
+**You rate a new piece** — from the inventory: a fresh drop or one taken off a hero. The piece is compared as it is — by
+the segments that are lit and "T4": Reforges still ahead don't count.
+
+Only from a verdict: enter a piece as usual, open the details and press **"Equip on…"** — or the button under the card
+on a phone. **"Equip" records the piece as worn in its slot.** A verdict offers it to those whose build it fits. Off-build pieces aren't offered by themselves — search the character by name in "Equip on whom?" or tap "Rate a piece for Caren": there "Equip" is on every piece, even a useless one — that's how you record what the hero wears in the game. "Equip on whom?" has a row
+per roster character saying what happens: "Equip — completes Speed", "Equip — Speed/Immu: set 3 of 4", "Replace helmet —
+the new one is better · Speed", "Replace helmet — completes Speed", "Equip — starts Speed". Name search covers all
+characters, not just the roster — except those replaced by Core Fusion.
+
+Under the verdict card: **"Equip on Caren"** or **"Replace Caren's helmet"**, and **"or — Rin · Speed ▸"** when someone
+else needs the piece too. The button is there only when the outcome holds the stamp and the piece goes into the
+assembly — or when the piece starts a new build. The card's third line is the outcome: "▲ set 3 of 4 Caren ·
+Speed/Immu", "▲ +25% Caren · Speed +1" ("+1" — the same in one more build). With "T4" on, the button and the message
+say " · T4".
+
+**"Equip" records the piece as worn, reassembles the builds and removes what it pushed out.** The slot's old worn piece leaves only if no build holds it; elsewhere — a piece that sat in the assembly before "Equip" and in none after it, and isn't worn. If the slot has a worn piece (or "Equip" removes the slot's piece), the button says "Replace". Pieces that became unneeded earlier (new data, an edit on the piece card, "Remove") are left alone by "Equip":
+on the card they get a "no longer needs it" line and "Remove from Caren".
+
+After "Equip" the message says where the piece went ("Counts in Speed, Speed/Immu") and which build it started
+("Started filling Speed"); after "Replace" — what to do with the old one: the same Epic — "The old weapon can feed the
+new one's Breakthrough" (an Epic is no loss, even at T4); the same Legendary — "Old helmet — evaluate it first: it may
+suit another hero": don't feed it to Breakthrough before you check it on the form. The new one at T4 — no material
+line. What was removed —
+there too: "Replaced: Caren's boots — the old Speed and Immunity ones are removed.", "Extras removed — not in any
+build.". After "Equip" the form clears as on "Next": slot, grade and set stay. "Undo" (8 seconds) puts everything back,
+the piece onto the form too. The app never offers the removed piece to other characters: take it off in the game and
+check it like a new one.
+
+**Upgraded a worn piece in the game** (Reforge, Breakthrough)? Fix its segments and "T4" on the piece card (see below).
+Or tap "Try a replacement" there, enter the piece as it is now and "Replace": to the app it's a new piece, and the old
+record goes.
+
+## Rating for a character
+
+A check for one character — across all their builds. It starts from the character card: **"Rate a piece for Caren"**
+next to "Caren's gear · N"; **"Gear up this build"** (no pieces yet), **"Try on"** on an empty slot (the slot and the
+missing set go onto the form), **"Try a replacement"** on a piece, **"Try on pieces"** under "The weakest" — they put the
+slot and set on the form and turn on the same mode.
+
+Above the form — the **"Only for · Caren ✕"** strip. While it's there: the card line, "On your characters now" and
+"Equip" are only about Caren, across all of Caren's builds; the stamp is shared, over the whole roster. "Next" keeps the
+mode; ✕ — everyone again. The title after " — " talks about others and about this character: "completes Speed/Immu on
+Caren", "Caren · Speed/Immu: set 3 of 4", "on Caren — on par: Speed ×2 at T4". The piece's set is in none of Caren's
+builds — the line "Caren doesn't need it: Attack isn't in Caren's builds.". With useful stats — "It fits Caren by stats, not by build." and the "Equip on Caren" button. A piece with no useful stats gets the line "This piece gives Caren nothing: no useful stats." — and the "Equip on Caren" button is still there, with "Wears it in game? Tap to record it as worn" under it. Tap it if Caren wears the piece in the game. If the slot already has a worn piece, it says "Replace Caren's {slot}". When you enter worn pieces, after "Equip" the form moves to the next empty slot; the button says "Next: {slot}".
+
+**"Try a replacement"** on a piece — the "Replace" button is always there and removes exactly that piece, whether the new
+one is better or worse — for the piece you enter next; "Next" drops the replacement.
 
 ## On the character card
 
-Under the build tabs: **"Equipped · N of 6"** — the six slots with substats colored by this build's chain, the
-Breakthrough tier and how many Reforges are done; the tab shows "Speed 6/6". A build with no pieces doesn't ask for
-any: comparisons only look at builds you're gearing — the card says so: "You don't fill Pen, Def, so the verdict
-doesn't ask for pieces there".
+At the top — **"Best assembled: Speed · set 4 of 4"** or **"Closest to done: …"**, then "Also assembled: …". The first tab is **"Worn · k/6"** — see the section below; the card opens on it when the hero has something worn, otherwise on the best build's tab; the build tab shows "Speed 6/6": pieces working for the build; "By stats" is the last tab.
+Under the tab — variant chips, "Filling" and the set bonuses with their tier.
 
-Set status: "Speed ×4 — complete". **Speed ×2** and **Penetration ×2** give no bonus at all below T4, so for them it's
-"Speed ×2 — complete, but the bonus only works at T4: now T1" (the lowest Breakthrough among its pieces). The same goes
-for **Immunity ×4**: its 4P (−30% damage taken) is there only at T4, its 2P from T0.
+The slots show how the variant is assembled: substats colored by its chain, Breakthrough next to them ("T4",
+"T0–T3"); marks "also in Speed/Immu", "not a build set". **"The weakest"** — which piece to replace first
+and what to look for. **"Missing: Immunity — 1 more, armor, gloves or boots."** — with "Try on".
 
-When all armor is on — **"The weakest"**: the weakest piece for this build and what to look for instead, for example
-"Look for Speed Gloves with CHC and CHD", plus a "Try on pieces" button. An off-build piece (put on "anyway") is
-always the weakest: look for the build's set instead. Weapons and accessories aren't compared here:
-their passive decides. An empty slot can take a piece from another build of the same character ("Take from Speed") —
-it's the same piece, editing it changes it everywhere. If outerpedia renames a build, its pieces don't get lost: the card shows
-"From the former build "Speed": 6 pieces" with **"Move to this build"** (into its empty slots).
+**"Caren's gear · N"** — a collapsed list of all her pieces by slot ("Helmet · 2", "Armor · 1"…) and where each one
+sits: "in Speed, Speed/Immu", "in every build"; each piece also shows its Breakthrough ("T4", "T0–T3"). A piece she no longer needs (the builds use better ones) gets a line and
+**"Remove from Caren"**. Such a piece isn't removed by itself; only the "Equip" that pushed it out removes it — with a message. A worn piece is marked "worn": while worn, it is "needed".
 
-Tap a piece to update it after upgrading in the game:
-- **segments** — yellow come from the evaluation; tap further to add orange ones after Reforge. Tapping a yellow one
-  lowers their number; to raise it, tap the stat name, pick the same stat and the yellow count. How many Reforges are done is counted from the orange segments (on an Epic, the one that added
-  the 4th substat counts too). There can't be more orange ones than Reforges: 6 on a Legendary, 9 after Singularity;
-  5 on an Epic with its 4th substat, none before it;
-- **Breakthrough** T0–T4 — "not set" until you mark it;
-- **Transistone** changed a stat — tap its name, pick the new one and how many yellow it has now (in the game
-  Transistone rerolls them too): the orange ones stay. A stat that's already on the piece can't be picked — the game
-  doesn't give it either;
-- **Remove from build**.
+**Only roster characters have gear.** "Equip" on a character outside the roster adds the character to the roster;
+importing a gear code and starting the app add everyone who has gear. Unstar Caren while Caren has gear — a window
+"Remove Caren from the roster? Caren's gear (N) is removed from the app.": "Yes, remove" — the message "Caren is out of
+the roster." with "Undo", "Cancel" — nothing.
+"Replace" with a roster code keeps characters who have gear — message "Kept in the roster — they have
+gear: Caren.".
 
-Enhance isn't tracked: everything worn is assumed to be +10.
+Tap a piece to fix it after upgrading in the game. The edit is narrow — only what upgrading changes:
+- **segments** — how many are lit on the substat in the game, 1–6, with no yellow/orange split. A tap sets the number,
+  tapping it again lowers it by one. A piece's segments add up to at most 22 on a Legendary and 17 on an Epic;
+- **"T4"** — you did Breakthrough T4; off — T0–T3 (on any piece, Epic weapons and accessories too);
+- **"+ 4th substat"** on an Epic with three — the first Reforge added a fourth;
+- **Transistone** changed a stat — that's not an edit: enter the piece again and "Equip", and "Remove from Caren" this
+  one;
+- **"Try a replacement"** — rating for Caren: "Replace" removes exactly this piece;
+- **"Remove from Caren"** — dismantled it, used it for Breakthrough, or she doesn't need it: builds reassemble.
+
+An edit removes nothing by itself: if another piece is no longer needed, it gets a "no longer needs it" line and "Remove
+from Caren".
+
+Enhance isn't tracked: pieces are assumed to be +10.
+
+## Worn and the hero's build
+
+The build the hero is dressed for is outlined among the tabs. On another build's tab, under the tabs, there is
+**"Re-dress for DPS ▸"** (for the variant shown). The hero's build is saved (with "Undo") and the **"Re-dress"** screen
+opens: what to wear from your own (one piece or "Wear all"), what you take off, what's missing. In the game you do the same yourself — the app only counts.
+
+After the update, heroes with gear get a notice "Picked builds from your pieces for N heroes — please check". "Check"
+opens "Heroes' builds" with the reasons; "All correct" saves. The rule: only one build → the one marked "Filling" → the
+one with more of the combo's bonuses on → the one with more of the combo's pieces → the first. A build marked "Not
+filling" is never picked.
+
+The card's first tab is **"Worn"**: the line "Build — Speed · set 3 of 4", six slots and the bonuses of the
+worn sets. For a build with several set combos, this line and every other place that names the hero's build show the combo: "Defense mix · Penetration". If one of the hero's pieces is better for their build (by at least 1 point, or it turns on a set, or gives a recommended weapon), the slot shows "Better in own pieces: … · Wear". An
+empty slot has "Enter": "Rate" opens for that slot, and after "Equip" the form moves to the next empty one ("Next:
+{slot}"). If the hero has at most one piece per slot, "Yes, all worn" replaces the entry.
+
+**"Share"** sits by the "Worn · N of 6" heading when at least one piece is marked worn. On a phone it opens the system
+share sheet with a link (send it in a messenger); on a computer the link is copied — "Link copied". Your friend opens it
+and sees a **"Shared · view only"** card: the hero, the build, the worn pieces with substats colored by their own
+settings. Nothing on the card is clickable except ✕ and "outerpedia ↗", and nothing changes on their side — neither the
+roster nor the gear. More — [Characters and guild code](Characters-and-guild-code).
 
 ## "On your characters now" in the verdict
 
-For the characters the piece suits, in the builds you're gearing: an **empty slot**, or how the new piece compares with
-the one on — **+25%**, **on par**, **−14%**. Two chains side by side show which chain places each piece covers, for
-example "+CHD (3rd) · −SPD (4th)": the new piece covers the 3rd place and loses the 4th. The percentage is useful
-segments weighted by chain place, counting the Reforges still ahead — so a fully reforged piece is compared fairly
-with a fresh one. More than +200% shows as **×3**, **×10**; if the one on has nothing useful for the build at all,
-the chip says **better** and the line below explains it.
+A row per character (among those the piece suits — in the roster) — their best outcome, with the variant name
+("Defense mix · Swiftness"). The "Equip" / "Replace" button on a row works as under the card: only for an outcome that
+holds the stamp and where the piece goes into the assembly, or when the piece starts a build.
 
-For weapons and accessories the passive can outweigh substats: a recommended piece against one that isn't
-recommended for the build shows **recommended** (better) or **stopgap** (worse) instead of a percentage — the
-percentage by segments stays on a line below, with the reason.
+- **completes** — the combo gets complete; **set 3 of 4** — the build gets closer to done;
+- **empty slot** — takes a free slot (e.g. "beyond Speed ×2");
+- **▲ +25%** / **▼ −14%** — better or worse than what's in the build (or the character's piece of its set in that slot —
+  then it's not "breaks a set"): two chains side by side, places "+CHD (3rd) · −SPD (4th)", the percentage is useful
+  segments weighted by chain place, both pieces as they are: Reforges still ahead don't count;
+- **on par** — including "on par: Speed ×2 at T4", when the new piece, until it's T4, would switch the bonus off;
+- **breaks a set** — better by segments, but it fits only in a set piece's place and the set falls apart. A line says
+  which piece would fix it — only if the new one would then really get "Equip": "Fits once you find another Immunity
+  piece: gloves or boots" (or "…Penetration piece at T4: helmet or armor") — even the plainest such piece would do. If
+  the character already has such a piece below T4 — "Fits once the Speed gloves reach Breakthrough T4" (or "the
+  Penetration armor and gloves"); an old record with no Breakthrough set ("T?") — "…are marked Breakthrough T4". Several
+  such pieces in the slot
+  and only one helps — its substats in brackets. In a "Pen mix" without T4, four Penetration pieces make Penetration ×4
+  (×4 has a bonus at T0 too, ×2 only at T4), and a piece of the other half doesn't fit — the line names the two
+  Penetration pieces to bring to T4. The other half's pieces don't get a "no longer needs it" line meanwhile. No advice
+  — neither a mark nor the plainest found piece would put it in;
+- **stats only** — the piece is not from the build's sets: better than the slot's piece, but it breaks a set — don't equip.
 
-Also shown: a 2+2 set the swap would break, the current piece's Breakthrough tier (the new one needs
-that many materials to catch up), and when the new piece is the same as the one on but not better — a tier of its
-Breakthrough. If, in the set combo you're gearing, the one on belongs to Speed ×2 or Penetration ×2 and is already T4,
-the new one is never above "on par": until it's T4, there's no set bonus. Pen ×4 isn't affected — its bonus works at
-any Breakthrough.
+Below — "More: …" with the character's other builds (tap to expand), "Leaves Speed as is", "Also counts toward … — which
+you don't fill" or "— it starts filling". For weapons and accessories the passive matters more than substats:
+**recommended** against a non-recommended one is better, **stopgap** against a recommended one is worse.
 
-What's equipped changes the verdict stamp in three cases.
+### The stamp
 
-**"Keep" and "Stopgap" → "Dismantle"** (a Legendary "Keep" — **"Fodder"**; armor only if you keep fodder) when all
-substats are entered and everyone the piece suits already wears as good or better — "on par" or ▼ — in the builds
-you're gearing. The piece itself isn't bad, it just won't improve anyone: "Dismantle — already better on Caren and
-Rin". If characters outside your roster want it, a line says who. The stamp stays when:
+- **"Keep" and "Stopgap" → "Dismantle"** (a Legendary "Keep" becomes "Fodder"; armor only if you keep fodder) when all
+  substats are entered and the piece gives nothing to anyone it suits: "on par", "worse". What keeps the stamp: a
+  character with no gear, the piece starts a build for them ("Equip — starts …"), "completes", "set 3 of 4", an empty
+  slot, "better", "breaks a set" and "on par because of T4" when better by segments, a different recommended passive,
+  for weapons and accessories an off-build piece in the slot, Breakthrough material that beats its piece. "Stats only"
+  and the quiet "By stats" line decide nothing either way. "Maybe" is never lowered.
+- **"Dismantle" → "Fodder"** when the same piece (armor — the same set, slot and grade; a Legendary weapon or accessory
+  — the same item; an Epic weapon — any Epic weapon, in the game always a Steel Sword, an Epic accessory — any Steel
+  Necklace, with any main stat) sits below T4 (or "T?") in a build a character is filling: "…worn below T4 — helmet on
+  Caren · Speed" (an old record at T1–T3 — "helmet on Caren · Speed — T2, 2 more to T4"). If a new Epic beats it —
+  **"Keep — better than the helmet on Caren: wear it and feed the old one to it"**; a new Legendary that beats the same
+  worn one, or a new piece already at T4 — "…: wear it": a removed Legendary gets evaluated first, it may suit someone
+  else. An exact copy of the worn one: that one below T4 —
+  "Fodder", at T4 — "Dismantle — already as good". "Maybe" with the same piece worn below T4: the new one beats it —
+  also "Keep — better than the…", otherwise the stamp stays, with a "Material: …" line.
 
-- a character it suits has nothing in Gear — that counts as wearing nothing, so the piece will come in handy;
-- a build you're gearing has this slot empty, or the piece in it is off-build;
-- the swap would break a 2+2 set, but the new piece has more useful segments — maybe it's worth reshuffling the sets;
-- it's "on par" only because the one on is the same piece at T4 (Speed ×2, Penetration ×2): after its own
-  Breakthrough the new one gets ahead;
-- a weapon or accessory has a different passive than the one on, and both are recommended: the build decides which is
-  better, not the substats;
-- the piece is Breakthrough material for the same piece worn and beats it: you wear it (see below).
+Dismantled a piece in the game? Remove it on the character card and the verdict follows.
 
-Only builds you've started count (at least one piece), plus the build you're gearing in try-on, even an empty one. A
-character you gear in Speed isn't held by a High Crit piece. Want a second build for them — start gearing it, and its
-empty slots keep the piece. Changed someone's gear in the game? Update it on their card, and the verdict follows. The
-dice on "Dismantle" doesn't count a 4th that would get the piece lowered again.
+## Core Fusion
 
-**A piece that's already in a build is a "Keep"**, even if on its own it would be "Dismantle", "Fodder" or "Maybe":
-"Keep — it's already in Aer · High Crit". In the game it may sit in your inventory (like in a gear preset), and
-dismantling it would knock it out of the build. Not needed there — remove it on the character card. A "Stopgap" stays a
-"Stopgap".
+**Core Fusion X replaces X.** After Core Fusion the regular hero is gone from the game, so the roster never holds both.
+Core Fusion has its own builds and its own priority chain. The same goes for Snow, Lisha, Veronica, Eternal, Notia and
+Epsilon.
 
-**"Dismantle" → "Fodder"** when the same piece
-(armor — same set, slot and grade; weapon or accessory — the same item) is worn below T4 and its Breakthrough is marked.
-The card says what for: "helmet on Caren · Speed — T2, 2 more to T4". A Breakthrough that's "not set" doesn't count:
-without it we don't know how many more are needed. If the new piece beats that worn one, the advice flips: **wear the
-new one and feed the old one to its Breakthrough**. In try-on, when the character's slot is empty or the new piece is
-better, it's "wear it" too.
+- **Star Core Fusion Eternal** while Eternal is there (in the roster or with gear) — a window "Mark Core Fusion
+  Eternal?": **all of Eternal's gear moves to Core Fusion Eternal**, along with what's marked worn, and Eternal turns inactive. The same window comes
+  up for "Equip on Core Fusion Eternal" and "Rate a piece for Core Fusion Eternal".
+- **Inactive Eternal** keeps its place in the list, Core Fusion Eternal right after it (whichever of the pair is in the roster), marked "replaced by Core Fusion Eternal": the
+  verdict doesn't consider Eternal, and Eternal isn't in "Equip on whom?" or in rating for a character.
+- **The star on Eternal** — a window "Switch back to Eternal?": Core Fusion Eternal leaves the roster, Core Fusion
+  Eternal's gear moves to Eternal.
+- After "Yes" — a message with "Undo"; "Cancel" changes nothing. "Filling" marks don't carry over: the heroes' builds
+  differ.
+- **Both at once** — in data saved by an older version, in a gear code or in a roster code: Core
+  Fusion stays, with no window, in one message. Core Fusion Eternal has no gear — Eternal's gear moves to Core Fusion
+  Eternal; it has its own — Eternal's gear is removed.
 
-## Who wears what
+## Who still needs gear
 
-☰ menu → **"Gear · N"** — the character list with the "with gear" filter (it's in the list itself too; a computer has
-no menu — turn the filter on there). The menu clears the list's other filters, so there are exactly N tiles. Each tile
-shows "6/6" from its most complete build; above the list — how many have builds filled, below it — how many in your
-roster have nothing yet (to gear them up, turn off "with gear").
+A hero tile shows how many pieces are marked worn: "0/6" until you mark any. The **"not fully equipped"** toggle in the
+character list keeps heroes with builds who wear fewer than 6 of 6 — including those who wear nothing; a hero replaced
+by their Core Fusion isn't shown. Together with "only mine" — who in your roster still needs gear. Menu ☰ →
+**"Not fully equipped · N"** turns both on and clears other filters: exactly N tiles. Everyone dressed — "Everyone is
+fully equipped — 6/6 each."
 
 ## Tutorial
 
-☰ → "Tutorial" → **"Gear · 1 min"**: five steps on the Caren · Speed example — the piece card, try-on, "Replace" and ✕.
-Your own equipment, try-on and roster don't change.
+☰ → "Tutorial" → **"Gear · 1 min"**: five steps on the example of Caren · Speed — the piece card, rating for Caren
+("Only for · Caren"), "Replace" and ✕. Your gear, the rating mode and roster don't change.
 
 ## Backup
 
-"Export / import" on the characters tab: the **OGC-GEAR1** code holds all equipment. Copy it to keep a backup or to
-move to another device; "Replace" there loads it instead of everything equipped, and "Undo" in the message brings
-the previous equipment back. During a tutorial there's no code: the page shows an example, not your gear.
+"Export / import" on the characters tab: the **OGC-GEAR2** code — all pieces, what's worn, the chosen builds and "Filling" marks. Copy it to keep a
+backup or move to another device; "Replace" there loads it instead of everything you had (everyone with gear joins the
+roster), and "Undo" brings the previous gear back. An old OGC-GEAR1 code still reads: pieces go to their characters, and
+builds with pieces become "Filling". During a tutorial there's no code: the page shows an example, not your pieces.
+
+The first launch of the new version moves your saved gear the same way — no piece is lost, except the regular hero's
+gear when Core Fusion has gear of its own (see [Core Fusion](#core-fusion)). Builds that now assemble themselves but
+weren't started before are shown once on the card: "Speed/Immu now assembles itself from Caren's gear". If something
+had to be fixed at launch (roster, Core Fusion), the fixed data is saved right away and the message shows once. If the
+saved data has something this version doesn't understand, nothing is overwritten at launch.

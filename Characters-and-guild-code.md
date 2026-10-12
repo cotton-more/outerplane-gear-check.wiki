@@ -19,11 +19,12 @@ clears one, "Reset" in the filter clears both. "Mine" and "nothing pressed" are 
 
 In the character card the element and class are icons on the portrait; the subclass and role are text. The star sits
 next to the name, the same as in the list. "outerpedia ↗" at the bottom of the header opens the character's guide on
-outerpedia in a new tab. The card has three tabs: "Worn" — what they wear in the game, "Pool" — all their pieces and why each is kept, "Builds" — the outerpedia reference, view only ([Equipment](Equipment#the-hero-card)).
+outerpedia in a new tab. Under the name — the hero's **stars**, six like the game's transcend (roster heroes only): tap, pick ★N in the window, and the window closes. Until you set them, the hero has their starting stars (★1–★3, as in the game); fewer can't be picked. Some heroes get crit from their stars; it counts in "Crit" on the "Worn" tab ([Equipment](Equipment#the-hero-card)), and [Team](Team-check) takes the stars from here. The card has three tabs: "Worn" — what they wear in the game, "Pool" — all their pieces and why each is kept, "Builds" — the outerpedia reference, view only ([Equipment](Equipment#the-hero-card)).
 
 Only roster characters have gear: "Equip" adds the character to the roster, loading a backup adds everyone who
-has gear. Unstar a character who has gear and a window warns that the gear is removed from the app; after "Yes,
-remove" — a message with "Undo".
+has gear. Unstar a character who has gear and a window warns that the gear is removed from the app (unlock it in the game, or it can't be dismantled); after "Yes,
+remove" — a message with "Undo". The hero's stars, crit number and pinned set go along with the gear. A hero without
+gear loses the star at once, and with it the same stars, crit number and set; "Undo" in the message brings them all back.
 
 Core Fusion replaces the hero: after Core Fusion the regular hero is gone from the game, so the roster never holds
 both. Star Core Fusion Eternal while Eternal is in the roster or has gear — a window: Eternal's gear moves to Core
@@ -37,7 +38,7 @@ with "Undo". More — [Equipment](Equipment#core-fusion).
 
 Everything you mark stays in your browser only — nothing is sent anywhere. To keep it safe or move it to another device
 there's a **backup**: More → "Backup" → "Backup — roster and gear in one code". The code
-(**OGC-GEAR4**) holds the whole roster, each hero's pieces in order, what's worn and the hero's pinned set. "Copy" — and save the code wherever is handy (notes, a message to yourself). On the other device paste it into
+(**OGC-GEAR6**) holds the whole roster, each hero's pieces in order, what's worn, the hero's pinned set, crit number and stars. "Copy" — and save the code wherever is handy (notes, a message to yourself). On the other device paste it into
 the same field and tap **"Replace"**: the roster and gear are replaced by the code, and the message's "Undo" brings the
 old ones back. The code may be split into lines — spaces and line breaks don't matter; a cut or damaged code won't load
 ("The code is damaged or cut off — copy all of it").

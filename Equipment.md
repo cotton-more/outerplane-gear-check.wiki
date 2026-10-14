@@ -127,6 +127,19 @@ stars on the card (by the name) and the app counts it: Poolside Trickster Regina
 stars, the hero has their starting ★1–★3 — no crit from stars there. Lower N only for what the app doesn't see — gems, the talisman, team buffs. The verdict, "Set aside", "Re-dress", the batch and trade all
 count crit this way: a crit-heavy piece loses to a piece with other stats once the hero has enough.
 
+**"EFF: ≈ 233"** under the crit line — for heroes who need EFF against a boss's RES: the boss can resist their debuffs
+(Tamara, Iota, Sigma, Ember…; heroes whose DoTs go through RES — Francesca, Vlada, Eris, Eliza, Drakhan — have no line).
+The app counts EFF by the game's formula: the hero's white EFF (level 100 or 120 — the hero's, by the stars, or the "Default level" setting; Ranger +50 by "Quirks"),
+the EFF main of gloves and accessory (at +10 by their Breakthrough), EFF% substats and the Effectiveness set — those
+multiply the white EFF only — and transcend stars (Gnosis Domine at ★4: ×2). "≈" means an estimate: the app can't see
+the EE, the talisman or gems, and the EE doubles EFF for many debuffers (Tamara: 233 in the app, 466 in the game). Tap
+the line — the sheet "EFF for Tamara": the number, "Hero 170 · gear 63" and the **"In game"** field. Type EFF from the
+hero's screen in the game and the "≈" goes. The number is kept as a factor over the app's count (466 / 233 = ×2):
+re-dress the hero and the line recounts itself, with "≈" again and a quiet line in the sheet, "Gear changed since you
+typed it" — check the game when convenient. "Reset" forgets the number. Enhance isn't recorded: gear counts at +10. EFF
+doesn't change the verdict, the pool, the batch or the one-hero trade: we don't know which boss a hero will fight. Only
+the team trade on «Team» with a boss raises it (see [Team check](Team-check)).
+
 **"Re-dress: +6.8 pts ▸"** appears above the slots when a layout made from the hero's own pieces is better than what's
 worn by 1+ point (a Legendary in place of an Epic — already at equal points), turns on an effect-set bonus or puts on a recommended weapon or accessory (then the button says
 "Re-dress: better passive"). The sheet shows the total (points, what turns on and off), a row per piece "— instead of the Speed
@@ -151,6 +164,11 @@ All the hero's pieces by slot, and on the right the reason each is kept (one, by
 T4**, **best {set}**, **by stats**, **reserve**. The rest is **"no longer needed"**: the layouts use better ones. Such a
 piece isn't removed by itself: dismantle it in the game and press **"Remove from Caren"**. The app never deletes a piece
 silently. Each piece also shows its Breakthrough ("T4", "T0–T3"). "Rate a piece for Caren" sits at the bottom.
+
+**"P parked"** instead of a reason — a piece a [trade](Trading-gear#at-the-end--replacements) took off and could give to
+nobody: it waits, locked in the game, for a hero who can wear it. The evaluation and the batch don't see it (never feed,
+never dismantled, never a Breakthrough target); the next trade offers it first. The mark goes once someone wears it;
+"Remove from Caren" as usual.
 
 **Only roster characters have gear.** "Equip" on a character outside the roster adds the character to the roster;
 importing a gear code and starting the app add everyone who has gear. Remove Caren from the roster (card → the stars by the name → "Remove from roster") while Caren has gear — a window
@@ -263,7 +281,7 @@ for Caren ("Only for · Caren"), "Replace" and ✕. Your gear, the rating mode a
 
 ## Backup
 
-More → "Backup": the **OGC-GEAR6** code — all pieces, what's worn, each hero's pinned set, crit number and stars. Copy it to keep a backup or
+More → "Backup": the **OGC-GEAR9** code — all pieces, what's worn and parked, each hero's pinned set, crit number, in-game EFF, stars and level. Copy it to keep a backup or
 move to another device; "Replace" there loads it instead of everything you had (everyone with gear joins the roster),
 and "Undo" brings the previous gear back. The code has no length limit: with many heroes it is long, and that's fine.
 The older codes still read — OGC-GEAR1 to 4; marks of the old model ("Filling", the chosen build, "Keep worn
